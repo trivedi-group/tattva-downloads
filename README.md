@@ -18,7 +18,7 @@ Bug reports are welcome. Compliments are also accepted, and need no log.
 
 ## Before you start
 
-1. Open the Releases page of this repository and choose the newest release.
+1. Open the [Releases page](https://github.com/trivedi-group/tattva-downloads/releases) of this repository and choose the newest release.
 2. Download the file that matches your computer. The file names carry the platform.
 
 * Mac with Apple silicon (M1 or later): Tattva Mac Apple, a disk image ending in .dmg.
@@ -75,7 +75,7 @@ To move your licence to a new computer, send the new device code to the Trivedi 
 
 ## Updates
 
-In Tattvā, open About and choose Check for updates. It makes one request to this page to see whether a newer release exists. On Windows and macOS it can download the update for you, after checking it against SHA256SUMS.txt. On Linux, download the new file by hand from the Releases page.
+In Tattvā, open About and choose Check for updates. It makes one request to this page to see whether a newer release exists. On Windows and macOS it can download the update for you, after checking it against SHA256SUMS.txt. On Linux, download the new file by hand from the [Releases page](https://github.com/trivedi-group/tattva-downloads/releases).
 
 ## Help
 
