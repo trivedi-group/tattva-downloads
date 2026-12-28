@@ -33,10 +33,11 @@ def packed(path):
                 if m.isfile() and m.name.rsplit("/", 1)[-1] == NAME:
                     return json.loads(t.extractfile(m).read().decode("utf-8"))
     elif path.endswith(".dmg"):
+        # The app also holds a link with the same name in another folder, so the full path is asked for.
         with tempfile.TemporaryDirectory() as d:
-            subprocess.run(["7z", "e", "-y", "-r", "-o" + d, path, NAME], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            subprocess.run(["7z", "e", "-y", "-o" + d, path, "Tattva/Tattva.app/Contents/Resources/" + NAME], stdout=subprocess.DEVNULL)
             f = Path(d) / NAME
-            if f.is_file() and f.stat().st_size:
+            if f.is_file():
                 return json.loads(f.read_text(encoding="utf-8"))
     return None
 
