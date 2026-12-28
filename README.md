@@ -4,6 +4,18 @@ This page holds the built copies of Tattv훮 for macOS, Windows and Linux. Tattv�
 
 Tattv훮 needs a licence file from the Trivedi Lab before it will run. No source code is stored here.
 
+## Tattv훮 is in beta, and it needs brave volunteers
+
+Think of this beta as a freshly tuned instrument. It runs, it gives you results, and now and then it makes a noise that nobody can explain. The basic tasks should run smoothly from raw files to results. Around them you may meet a button with rough edges, a screen that is still finding its best side, or a feature that runs headfirst into a memory wall when your dataset is very large.
+
+**Would you like to be a beta tester?** Message [Drupad Trivedi on LinkedIn](https://www.linkedin.com/in/drupadtrivedi) and ask for a beta testing licence. Tattv훮 will not run without one, however nicely you ask it.
+
+**There is one condition.** When something goes wrong, please send us the technical log from the app. "It broke" is a feeling. A log is data, and we are analytical chemists, so we much prefer data. Every log helps to fix a problem before the main release reaches the wider community.
+
+**Sending it is easy.** If a run stops, choose Preview the support report, read it, then press Send. At any other time, open About and choose Save support report. Nothing is sent until you choose to send it. The log holds your licence name and affiliation, your settings, the software versions on your computer and the run log, which includes the names of your data files and folders. It holds no spectra or results tables. Please keep patient names and other personal information out of file and folder names.
+
+Bug reports are welcome. Compliments are also accepted, and need no log.
+
 ## Before you start
 
 1. Open the Releases page of this repository and choose the newest release.
