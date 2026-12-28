@@ -1,0 +1,33 @@
+name: Release notes
+
+# Writes the What's new list on the release page when a release is published. The list is read from the app files of that release, so it is
+# the same list that people see in the app. To run it again, open the Actions tab, choose Release notes, press Run workflow and give the tag.
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag of the release, for example v0.1.1beta"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency: release-notes
+
+jobs:
+  notes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fill in the release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: python3 .github/release_notes.py "$TAG"
