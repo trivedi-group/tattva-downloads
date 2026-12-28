@@ -8,7 +8,7 @@ Tattvā needs a licence file from the Trivedi Lab before it will run. No source 
 
 Think of this beta as a freshly tuned instrument. It runs, it gives you results, and now and then it makes a noise that nobody can explain. The basic tasks should run smoothly from raw files to results. Around them you may meet a button with rough edges, a screen that is still finding its best side, or a feature that runs headfirst into a memory wall when your dataset is very large.
 
-**Would you like to be a beta tester?** Message [Drupad Trivedi on LinkedIn](https://www.linkedin.com/in/drupadtrivedi) and ask for a beta testing licence. Tattvā will not run without one, however nicely you ask it.
+**Would you like to be a beta tester?** Message [Drupad Trivedi](https://www.linkedin.com/in/drupadtrivedi) and ask for a beta testing licence. Tattvā will not run without one, however nicely you ask it.
 
 **There is one condition.** When something goes wrong, please send us the technical log from the app. "It broke" is a feeling. A log is data, and we are analytical chemists, so we much prefer data. Every log helps to fix a problem before the main release reaches the wider community.
 
