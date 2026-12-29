@@ -75,7 +75,9 @@ To move your licence to a new computer, send the new device code to the Trivedi 
 
 ## Updates
 
-In Tattvā, open About and choose Check for updates. It makes one request to this page to see whether a newer release exists. On Windows and macOS it can download the update for you, after checking it against SHA256SUMS.txt. On Linux, download the new file by hand from the [Releases page](https://github.com/trivedi-group/tattva-downloads/releases).
+In Tattvā, open About and choose Check for updates. If a newer release exists, press Update now. Tattvā downloads it, checks it against SHA256SUMS.txt, closes, replaces the old copy and opens again in the same browser tab. This works on macOS, Windows and Linux from version 0.1.2beta on.
+
+If you have 0.1beta or 0.1.1beta, install the next version by hand once more. Quit Tattvā first, with the Quit button on its page, because your computer cannot replace a program that is still open. Then install as described above, and choose Replace if you are asked.
 
 ## Help
 
